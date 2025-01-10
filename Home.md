@@ -21,7 +21,7 @@ Avec cette application, vous pouvez analyser l’utilisation des salles, vérifi
 Découvrez comment :
 * Installer et configurer l’application.
 * Utiliser efficacement les commandes.
-* Résoudre les problèmes courants. 🔧
+* Résoudre les problèmes courants. 
 
 ### 📘 Guide Développeur
 Destiné aux contributeurs, il inclut :
