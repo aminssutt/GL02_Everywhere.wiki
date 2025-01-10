@@ -1,4 +1,4 @@
-# Manuel Utilisateur pour la CLI de Gestion de Salles de Classes
+# Manuel Utilisateur
 
 ## Table des Matières
 
