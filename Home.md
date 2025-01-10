@@ -9,11 +9,11 @@ Ce projet vise à effectuer une gestion et analyse des salles d'un établissemen
 Avec cette application, vous pouvez analyser l’utilisation des salles, vérifier leur disponibilité et même générer des calendriers personnalisés. 
 
 ### ✨ Fonctionnalités principales :
-* 📝 Vérification de la syntaxe des fichiers .CRU.
-* 🔍 Recherche de salles pour un cours spécifique.
-* 📊 Analyse des taux d’occupation et des données d’utilisation.
-* 📂 Génération de fichiers iCalendar.
-* 🏢 Classement des salles selon leur capacité ou leur disponibilité.
+*  Vérification de la syntaxe des fichiers .CRU.
+*  Recherche de salles pour un cours spécifique.
+*  Analyse des taux d’occupation et des données d’utilisation.
+*  Génération de fichiers iCalendar.
+*  Classement des salles selon leur capacité ou leur disponibilité.
 
 ## 📚 Documentation disponible
 ### 📕 Manuel Utilisateur
@@ -26,25 +26,25 @@ Découvrez comment :
 ### 📘 Guide Développeur
 Destiné aux contributeurs, il inclut :
 
-* 🛠️ Organisation et structure du programme.
-* 📦 Gestion des dépendances et des modules.
-* ✍️ Étapes pour ajouter de nouvelles fonctionnalités.
-* 🚀 Suggestions pour les prochaines améliorations.
+* Organisation et structure du programme.
+* Gestion des dépendances et des modules.
+* Étapes pour ajouter de nouvelles fonctionnalités.
+* Suggestions pour les prochaines améliorations.
 
 ## 🚀 État actuel du projet
 ### Version actuelle : 1.0.0
 
 ### 🔗 Fonctionnalités existantes :
-* ✅ Vérification des fichiers .CRU.
-* ✅ Recherche des salles liées à un cours.
-* ✅ Consultation des capacités et disponibilités des salles.
-* ✅ Analyse des taux d’occupation avec génération de graphiques.
-* ✅ Création de fichiers iCalendar pour une meilleure organisation.
+* Vérification des fichiers .CRU.
+* Recherche des salles liées à un cours.
+* Consultation des capacités et disponibilités des salles.
+* Analyse des taux d’occupation avec génération de graphiques.
+* Création de fichiers iCalendar pour une meilleure organisation.
 ### 🔮 Prochaines étapes :
-* 🖥️ Développement d’une interface graphique utilisateur (GUI).
-* 📅 Ajout d’un système de réservation en temps réel.
-* 🛎️ Intégration de notifications pour les administrateurs.
-* ⚡ Optimisation des algorithmes de recherche et des performances.
+* Développement d’une interface graphique utilisateur (GUI).
+* Ajout d’un système de réservation en temps réel.
+* Intégration de notifications pour les administrateurs.
+* Optimisation des algorithmes de recherche et des performances.
 
 ## 🤝 Contribuer au projet
 Nous adorons les contributions extérieures ! 
