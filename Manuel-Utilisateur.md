@@ -1,12 +1,9 @@
 # Manuel Utilisateur pour la CLI de Gestion de Salles de Classes
 
-Bienvenue dans le manuel utilisateur pour la CLI de gestion de salles de classes. Ce document vous guidera à travers les différentes fonctionnalités offertes par la CLI, vous expliquant comment utiliser chaque commande et ce que vous pouvez attendre de chaque fonctionnalité.
-
 ## Table des Matières
 
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Utilisation](#utilisation)
+1. [Installation](#installation)
+2. [Utilisation](#utilisation)
     - [Vérification de la Syntaxe d'un Fichier .CRU](#vérification-de-la-syntaxe-dun-fichier-cru)
     - [Recherche de Salles Associées à un Cours](#recherche-de-salles-associées-à-un-cours)
     - [Capacité d'une Salle](#capacité-dune-salle)
@@ -15,11 +12,7 @@ Bienvenue dans le manuel utilisateur pour la CLI de gestion de salles de classes
     - [Génération d'un Fichier iCalendar](#génération-dun-fichier-icalendar)
     - [Taux d'Occupation des Salles](#taux-doccupation-des-salles)
     - [Classement des Salles](#classement-des-salles)
-4. [Exemples d'Utilisation](#exemples-dutilisation)
-
-## Introduction
-
-La CLI de gestion de salles de classes est un outil conçu pour aider les administrateurs et les enseignants à gérer efficacement les salles de classe. Elle permet de vérifier la syntaxe des fichiers .CRU, de rechercher des salles associées à des cours, de vérifier la capacité et la disponibilité des salles, de générer des fichiers iCalendar, et bien plus encore.
+3. [Exemples d'Utilisation](#exemples-dutilisation)
 
 ## Installation
 
