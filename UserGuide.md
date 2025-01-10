@@ -118,32 +118,32 @@ node cli.js classementSalles <chemin_du_fichier> <ordre>
 ```sh
 node cli.js check ./data.cru
 ```
-## Exemple 2 : Recherche de Salles Associées à un Cours
+### Exemple 2 : Recherche de Salles Associées à un Cours
 ```sh
 node cli.js recherche-salle ./data.cru MC01
 ```
-## Exemple 3 : Capacité d'une Salle
+### Exemple 3 : Capacité d'une Salle
 ```sh
 node cli.js capacite-salle ./data.cru P202
 ```
-## Exemple 4 : Disponibilité d'une Salle
+### Exemple 4 : Disponibilité d'une Salle
 ```sh
 node cli.js disponibilite-salle ./data.cru B101
 ````
-## Exemple 5 : Salles Disponibles pour un Créneau Horaires
+### Exemple 5 : Salles Disponibles pour un Créneau Horaires
 
 ```sh
 node cli.js salles-disponibles ./data.cru 08:00-12:00
 ```
-## Exemple 6 : Génération d'un Fichier iCalendar
+### Exemple 6 : Génération d'un Fichier iCalendar
 ```sh
 node cli.js generer-icalendar ./data.cru 2024-10-01 2024-10-31 MC01
 ```
-## Exemple 7 : Taux d'Occupation des Salles
+### Exemple 7 : Taux d'Occupation des Salles
 ```sh
 node cli.js taux-occupation ./data.cru
 ```
-## Exemple 8 : Classement des Salles
+### Exemple 8 : Classement des Salles
 ```sh
 node cli.js classement-salles ./data.cru desc
 ```
