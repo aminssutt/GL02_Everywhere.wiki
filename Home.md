@@ -16,14 +16,14 @@ Avec cette application, vous pouvez analyser l’utilisation des salles, vérifi
 *  Classement des salles selon leur capacité ou leur disponibilité.
 
 ## 📚 Documentation disponible
-### 📕 [Manuel Utilisateur](https://github.com/aminssutt/GL02_Everywhere/wiki/Guide-pour-les-d%C3%A9veloppeurs)
+### 📕 [Manuel Utilisateur](https://github.com/aminssutt/GL02_Everywhere/wiki/Manuel-Utilisateur)
 
 Découvrez comment :
 * Installer et configurer l’application.
 * Utiliser efficacement les commandes.
 * Résoudre les problèmes courants. 
 
-### 📘 Guide Développeur
+### 📘 [Guide Développeur](https://github.com/aminssutt/GL02_Everywhere/wiki/Guide-pour-les-d%C3%A9veloppeurs)
 Destiné aux contributeurs, il inclut :
 
 * Organisation et structure du programme.
