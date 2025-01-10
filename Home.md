@@ -19,17 +19,17 @@ Avec cette application, vous pouvez analyser l’utilisation des salles, vérifi
 ### 📕 Manuel Utilisateur
 
 Découvrez comment :
-Installer et configurer l’application.
-Utiliser efficacement les commandes.
-Résoudre les problèmes courants. 🔧
+* Installer et configurer l’application.
+* Utiliser efficacement les commandes.
+* Résoudre les problèmes courants. 🔧
 
 ### 📘 Guide Développeur
 Destiné aux contributeurs, il inclut :
 
-🛠️ Organisation et structure du programme.
-📦 Gestion des dépendances et des modules.
-✍️ Étapes pour ajouter de nouvelles fonctionnalités.
-🚀 Suggestions pour les prochaines améliorations.
+* 🛠️ Organisation et structure du programme.
+* 📦 Gestion des dépendances et des modules.
+* ✍️ Étapes pour ajouter de nouvelles fonctionnalités.
+* 🚀 Suggestions pour les prochaines améliorations.
 
 ## 🚀 État actuel du projet
 ### Version actuelle : 1.0.0
@@ -50,17 +50,17 @@ Destiné aux contributeurs, il inclut :
 Nous adorons les contributions extérieures ! 💡
 Voici comment rejoindre l’aventure :
 
-Consultez le **Guide Développeur**. 📘
-Parcourez les **issues** existantes sur [GitHub](https://github.com/aminssutt/GL02_Everywhere/issues). 🔍
-Respectez les conventions de code. 🛠️
-Soumettez vos **pull requests** et participez à l’amélioration du projet. 💻
+* Consultez le **Guide Développeur**. 📘
+* Parcourez les **issues** existantes sur [GitHub](https://github.com/aminssutt/GL02_Everywhere/issues). 🔍
+* Respectez les conventions de code. 🛠️
+* Soumettez vos **pull requests** et participez à l’amélioration du projet. 💻
 
 ## 📫 Support et assistance
 Pour toute question ou problème :
 
 🐛 **Signalez un bug** ou une amélioration sur [GitHub](https://github.com/aminssutt/GL02_Everywhere/issues).
-📖 Consultez le **Manuel Utilisateur** pour des solutions rapides.
-✉️ Contactez directement l’équipe via GitHub si nécessaire.
+* 📖 Consultez le **Manuel Utilisateur** pour des solutions rapides.
+* ✉️ Contactez directement l’équipe via GitHub si nécessaire.
 
 ## 📅 Dernière mise à jour
 Cette documentation évolue régulièrement pour rester à jour.
