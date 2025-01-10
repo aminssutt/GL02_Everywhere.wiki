@@ -16,7 +16,7 @@ Avec cette application, vous pouvez analyser l’utilisation des salles, vérifi
 *  Classement des salles selon leur capacité ou leur disponibilité.
 
 ## 📚 Documentation disponible
-### 📕 Manuel Utilisateur
+### 📕 [Manuel Utilisateur](https://github.com/aminssutt/GL02_Everywhere/wiki/Guide-pour-les-d%C3%A9veloppeurs)
 
 Découvrez comment :
 * Installer et configurer l’application.
