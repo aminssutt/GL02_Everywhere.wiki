@@ -66,4 +66,4 @@ Pour toute question ou problème :
 Cette documentation évolue régulièrement pour rester à jour.
 Dernière révision : 10/01/2025 📌
 
-_ Développé avec passion par l’équipe GL02 pour simplifier la gestion des espaces au quotidien. _
+_ Développé avec passion par l’équipe GL02 pour simplifier la gestion des espaces au quotidien._
