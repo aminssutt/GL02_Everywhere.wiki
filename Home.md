@@ -60,6 +60,7 @@ Pour toute question ou problème :
 
 * **Signalez un bug** ou une amélioration sur [GitHub](https://github.com/aminssutt/GL02_Everywhere/issues).
 *  Consultez le **Manuel Utilisateur** pour des solutions rapides.
+*  Pour plus d'informations, veuillez voir notre **plan de test** via ce lien : https://docs.google.com/document/d/1Axvv0RJe6lcUmoSECUpIfhr-KylsT7ze1iM20CruBHI/edit?usp=sharing
 *  Contactez directement l’équipe via GitHub si nécessaire.
 
 ## 📅 Dernière mise à jour
